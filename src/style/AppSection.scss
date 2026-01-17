@@ -1,0 +1,115 @@
+/* ===== SECTIONS ==== */
+.section {
+  margin-bottom: 4rem;
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+.sections-container {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  display: flex;
+  width: 90vw;
+  gap: 1rem;
+  padding: 1rem 0;
+
+  .carousel-track {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+    scroll-behavior: smooth;
+    padding: 0 1rem;
+
+    .card {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      flex: 0 0 calc(33.33% - 1rem);
+      gap: 1rem;
+      scroll-snap-align: start;
+      justify-content: space-around;
+      padding: 1rem;
+      text-align: left;
+      border-radius: 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      background: var(--card);
+      overflow: hidden;
+      transition: .3s;
+
+      .img {
+        width: 100%;
+        height: 40vh;
+        object-fit: cover;
+        border-radius: .5rem;
+        grid-column: 1 / 3;
+      }
+
+      .title {
+        font-size: 1.25rem;
+        font-weight: 500;
+        text-align: left !important;
+        grid-column: 1 / 3;
+      }
+
+      .description {
+        font-size: 1rem;
+        text-align: left;
+        grid-column: 1 / 3;
+      }
+
+      .price {
+        font-size: 1.25rem;
+        font-weight: 600;
+        align-content: center;
+      }
+
+      button {
+        width: 100%;
+        font-size: 1.2rem;
+        font-weight: 600;
+        padding: .6rem 1.5rem;
+        border: none;
+        border-radius: 1rem;
+        background: var(--theme);
+        color: var(--body);
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: var(--header);
+        color: var(--icon);
+      }
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+#favoritos {
+  .card {
+    background: rgb(156, 89, 255);
+  }
+}
+
+::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* ===== MEDIA QUERIES ==== */
+@media screen and (min-width: 1068px) and (max-width: 1368px) {}
+
+@media screen and (min-width: 992px) and (max-width: 1068px) {}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {}

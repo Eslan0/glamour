@@ -1,0 +1,152 @@
+/* ==== RESET ==== */
+@import url("https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900");
+@import url("https://fonts.googleapis.com/css?family=Kode+Mono:100,200,300,400,500,600,700");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:wght@400;500;700;900&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,
+pre,header,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,stron,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hg,oup,menu,nav,output,ruby,section,summary,time,mark,audio,video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section {
+  display: block;
+}
+
+ol, ul, a {
+  list-style: none;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after, q:before, q:after {
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* ==== STYLES ==== */
+:root {
+  --body: #F8F8FF;
+  --header: #C900C2;
+  --footer: #262B32;
+  --card: #FEFEFA;
+  --icon: #F5FFFA;
+  --text: #090C11;
+  --logo: #fffafb;
+  --theme: #C900CC;
+  --whatsapp: #25d366;
+  --shadow: 0 1rem 4rem #424141;
+  --nave: #353a3e;
+  --ease-spring: linear(0, 0.01, 0.04 1.6%, 0.161 3.3%, 0.816 9.4%, 1.046, 1.189 14.4%, 1.231, 1.254 17%, 1.259, 1.257 18.6%, 1.236, 1.194 22.3%, 1.057 27%, 0.999 29.4%, 0.955 32.1%, 0.942, 0.935 34.9%, 0.933, 0.939 38.4%, 1 47.3%, 1.011, 1.017 52.6%, 1.016 56.4%, 1 65.2%, 0.996 70.2%, 1.001 87.2%, 1);
+  --font: "Inter", sans-serif, 'Roboto', sans-serif;
+  --font2: "Poppins", sans-serif;
+}
+
+[data-theme="dark"] {
+  --body: #262B32;
+  --footer: #090C11;
+  --card: #353a3e;
+  --text: #F5FFFA;
+  --theme: #F5FFFA;
+}
+
+[data-theme="light"] #header #theme .light {
+  display: none;
+}
+
+[data-theme="dark"] #header #theme .dark {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: .8em;
+  background-color: var(--body);
+  transition: all 0.4s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--header);
+  border: 2px solid var(--body);
+  border-radius: 1em;
+}
+
+#root {
+  display: grid;
+  grid-template-rows: 1fr auto 200px;
+  height: 100vh;
+  font-size: 16px;
+  font-family: var(--font);
+  background: var(--body);
+  
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root, #footer, a, button {
+  transition: .3s ease-out;
+}
+
+noscript {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: var(--body);
+  color: var(--text);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+/* ===== MEDIA QUERIES ==== */
+@media screen and (min-width: 1068px) and (max-width: 1368px) {}
+
+@media screen and (min-width: 992px) and (max-width: 1068px) {}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  #root, #footer, a, button {
+    transition: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  ::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  #root, #footer, a, button {
+    transition: none;
+  }
+}

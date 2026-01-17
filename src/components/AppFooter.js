@@ -1,3 +1,6 @@
+import React from "react";
+import "../style/AppFooter.scss";
+
 function AppFooter() {
   return (
     <footer id="footer">
@@ -26,7 +29,7 @@ function AppFooter() {
         <ul>
           <p>Copyright &copy; 2025 Glamour Essence</p>
           <p>Stack for Developers:<br/> React + HTML5 + CSS3 + JavaScript</p>
-          <li><a id="dev" href="https://abrell.netlify.app" target="_blank" rel="noopener noreferrer">Developed by Abrell</a></li>
+          <li><a id="dev" href="https://abrell.com.br" target="_blank" rel="noopener noreferrer">Developed by Abrell</a></li>
         </ul>
       </nav>
       <nav id="navigation">
@@ -39,6 +42,6 @@ function AppFooter() {
       </nav>
     </footer>
   );
-}
+};
 
 export default AppFooter;

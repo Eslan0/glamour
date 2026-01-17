@@ -6,14 +6,12 @@ import AppScript from "../components/AppScript";
 
 const Home = () => {
   return (
-  <>
-    <div id="boxContent">
+    <>
       <AppHeader />
       <AppMain />
-    </div>
-    <AppFooter />
-    <AppScript />
-  </>
+      <AppFooter />
+      <AppScript />
+    </>
   );
 };
 

@@ -10,9 +10,9 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const ordersResponse = await axios.get("http://localhost:5000/api/v1/orders");
-        const productsResponse = await axios.get("http://localhost:5000/api/v1/products");
-        const usersResponse = await axios.get("http://localhost:5000/api/v1/users");
+        const ordersResponse = await axios.get(process.env.REACT_APP_API_AUTH);
+        const productsResponse = await axios.get(process.env.REACT_APP_API_AUTH);
+        const usersResponse = await axios.get(process.env.REACT_APP_API_AUTH);
         setOrders(ordersResponse.data);
         setProducts(productsResponse.data);
         setUsers(usersResponse.data);

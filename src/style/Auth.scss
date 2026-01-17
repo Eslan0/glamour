@@ -1,3 +1,4 @@
+/* ==== STYLES ==== */
 .login, .register {
   width: 100%;
   height: 100vh;
@@ -55,3 +56,12 @@
     }
   }
 }
+
+/* ===== MEDIA QUERIES ==== */
+@media screen and (min-width: 1068px) and (max-width: 1368px) {}
+
+@media screen and (min-width: 992px) and (max-width: 1068px) {}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {}

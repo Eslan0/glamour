@@ -2,6 +2,7 @@ import React, { useState, useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import { login as loginRequest } from "../services/authService";
 import { AuthContext } from "../context/AuthContext";
+import "../style/Auth.scss";
 
 const Login = () => {
   const [email, setEmail] = useState('');
